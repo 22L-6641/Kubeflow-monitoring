@@ -1,0 +1,9 @@
+﻿NAME                              TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                                                            AGE
+cache-server                      ClusterIP   10.96.200.105   <none>        443/TCP                                                            9h
+metadata-envoy-service            ClusterIP   10.96.199.62    <none>        9090/TCP                                                           9h
+metadata-grpc-service             ClusterIP   10.96.103.185   <none>        8080/TCP                                                           9h
+ml-pipeline                       ClusterIP   10.96.77.233    <none>        8888/TCP,8887/TCP                                                  9h
+ml-pipeline-ui                    ClusterIP   10.96.25.216    <none>        80/TCP                                                             9h
+ml-pipeline-visualizationserver   ClusterIP   10.96.10.89     <none>        8888/TCP                                                           9h
+mysql                             ClusterIP   10.96.120.179   <none>        3306/TCP                                                           9h
+seaweedfs                         ClusterIP   10.96.23.243    <none>        8111/TCP,8333/TCP,9000/TCP,9333/TCP,19333/TCP,18888/TCP,8888/TCP   9h

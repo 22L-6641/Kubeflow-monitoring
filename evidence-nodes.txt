@@ -1,0 +1,2 @@
+﻿NAME                      STATUS   ROLES           AGE   VERSION
+mlops-lab-control-plane   Ready    control-plane   9h    v1.37.0

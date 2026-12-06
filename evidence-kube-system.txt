@@ -1,0 +1,9 @@
+﻿NAME                                              READY   STATUS    RESTARTS     AGE
+coredns-5959f767ff-2vq9f                          1/1     Running   0            8h
+coredns-5959f767ff-r2rpd                          1/1     Running   0            8h
+etcd-mlops-lab-control-plane                      1/1     Running   1 (9h ago)   9h
+kindnet-25jk6                                     1/1     Running   1 (9h ago)   9h
+kube-apiserver-mlops-lab-control-plane            1/1     Running   1 (9h ago)   9h
+kube-controller-manager-mlops-lab-control-plane   1/1     Running   1 (9h ago)   9h
+kube-proxy-fz5h4                                  1/1     Running   1 (9h ago)   9h
+kube-scheduler-mlops-lab-control-plane            1/1     Running   1 (9h ago)   9h

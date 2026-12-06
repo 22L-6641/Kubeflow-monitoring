@@ -1,0 +1,1 @@
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"up","container":"ml-pipeline-api-server","endpoint":"http","instance":"10.244.0.27:8888","job":"ml-pipeline","namespace":"kubeflow","pod":"ml-pipeline-6c77cd77b6-9h9jn","service":"ml-pipeline"},"value":[1796533801.870,"1"]}]}}
